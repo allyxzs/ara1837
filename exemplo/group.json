@@ -1,0 +1,48 @@
+{
+ "trip": "Lisbon long weekend (fictional)",
+ "members": [
+  "Ana",
+  "Bruno",
+  "Carla",
+  "Diego"
+ ],
+ "expenses": [
+  {
+   "payer": "Ana",
+   "amount": 480,
+   "label": "Hotel"
+  },
+  {
+   "payer": "Bruno",
+   "amount": 132,
+   "label": "Meals"
+  },
+  {
+   "payer": "Carla",
+   "amount": 64,
+   "label": "Transport"
+  },
+  {
+   "payer": "Diego",
+   "amount": 96,
+   "label": "Tickets"
+  }
+ ],
+ "decisions": [
+  {
+   "topic": "Dinner",
+   "options": {
+    "Market dinner": 3,
+    "Rooftop dinner": 1
+   }
+  }
+ ],
+ "meetings": [
+  {
+   "name": "Station clock",
+   "time": "18:30",
+   "arrived": 3,
+   "total": 4
+  }
+ ]
+}
