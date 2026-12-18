@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="system-ui,sans-serif">
+<rect width="760" height="420" rx="24" fill="#070b14"/>
+<text x="36" y="52" fill="#f8fafc" font-size="24" font-weight="700">ARA 1837 — balances after split</text>
+<text x="36" y="118" fill="#cbd5e1" font-size="17">Ana</text>
+<line x1="380" y1="88" x2="380" y2="136" stroke="#ffffff" opacity="0.25"/>
+<rect x="380.0" y="96" width="280.0" height="28" rx="14" fill="#4ade80"/>
+<text x="676" y="118" fill="#f8fafc" font-size="17" font-weight="700">287.00</text>
+<text x="36" y="194" fill="#cbd5e1" font-size="17">Bruno</text>
+<line x1="380" y1="164" x2="380" y2="212" stroke="#ffffff" opacity="0.25"/>
+<rect x="320.5" y="172" width="59.5" height="28" rx="14" fill="#38bdf8"/>
+<text x="676" y="194" fill="#f8fafc" font-size="17" font-weight="700">-61.00</text>
+<text x="36" y="270" fill="#cbd5e1" font-size="17">Carla</text>
+<line x1="380" y1="240" x2="380" y2="288" stroke="#ffffff" opacity="0.25"/>
+<rect x="254.1" y="248" width="125.9" height="28" rx="14" fill="#38bdf8"/>
+<text x="676" y="270" fill="#f8fafc" font-size="17" font-weight="700">-129.00</text>
+<text x="36" y="346" fill="#cbd5e1" font-size="17">Diego</text>
+<line x1="380" y1="316" x2="380" y2="364" stroke="#ffffff" opacity="0.25"/>
+<rect x="285.4" y="324" width="94.6" height="28" rx="14" fill="#38bdf8"/>
+<text x="676" y="346" fill="#f8fafc" font-size="17" font-weight="700">-97.00</text>
+</svg>
